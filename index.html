@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI API Directory 2026 — Free & Trial AI APIs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Improved vibrant dark theme */
+            --bg-primary: #0d1117;
+            --bg-secondary: #161b22;
+            --bg-tertiary: #21262d;
+            --bg-card: #1c2128;
+            --text-primary: #f0f6fc;
+            --text-secondary: #8b949e;
+            --text-muted: #6e7681;
+            --accent-blue: #58a6ff;
+            --accent-purple: #a371f7;
+            --accent-green: #3fb950;
+            --accent-yellow: #d29922;
+            --accent-orange: #f0883e;
+            --accent-red: #f85149;
+            --accent-cyan: #39c5cf;
+            --accent-pink: #f778ba;
+            --accent-indigo: #818aff;
+            --tier-s: #39c5cf;
+            --tier-a: #3fb950;
+            --tier-b: #d29922;
+            --tier-c: #f0883e;
+            --tier-d: #f85149;
+            --border-color: #30363d;
+            --border-light: #21262d;
+            --hover-bg: #262c36;
+            --code-bg: #161b22;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.5);
+            --glow-cyan: 0 0 20px rgba(57,197,207,0.3);
+            --glow-green: 0 0 20px rgba(63,185,80,0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(13, 17, 23, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            padding: 0 2rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+
+        .nav-logo {
+            font-weight: 800;
+            font-size: 1.35rem;
+            background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-logo::before {
+            content: '◆';
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-search {
+            position: relative;
+        }
+
+        .nav-search input {
+            background: linear-gradient(145deg, var(--bg-tertiary), var(--bg-secondary));
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 0.65rem 1rem 0.65rem 2.75rem;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            width: 300px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .nav-search input:focus {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 0 3px rgba(57,197,207,0.15);
+        }
+
+        .nav-search input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .nav-search::before {
+            content: '🔍';
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        /* Main Content */
+        .main {
+            padding-top: 64px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 2rem 3.5rem;
+            background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 30% 20%, rgba(57,197,207,0.08) 0%, transparent 50%),
+                        radial-gradient(ellipse at 70% 80%, rgba(88,166,255,0.06) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.25rem;
+            background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-cyan) 50%, var(--accent-blue) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-subtitle {
+            font-size: 1.35rem;
+            color: var(--text-secondary);
+            max-width: 750px;
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero-stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+        }
+
+        .hero-stat-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Quick Picks */
+        .quick-picks {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            letter-spacing: -0.02em;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 28px;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-blue));
+            border-radius: 2px;
+        }
+
+        .quick-picks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+
+        .quick-pick-card {
+            background: linear-gradient(145deg, var(--bg-card), var(--bg-tertiary));
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quick-pick-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue));
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .quick-pick-card:hover {
+            border-color: var(--accent-cyan);
+            background: var(--hover-bg);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .quick-pick-card:hover::before {
+            opacity: 1;
+        }
+
+        .quick-pick-label {
+            font-size: 0.7rem;
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .quick-pick-value {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .quick-pick-desc {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+            line-height: 1.5;
+        }
+
+        /* Section Container */
+        .section {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Filters */
+        .filters {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 0.6rem 1.25rem;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            background: var(--hover-bg);
+            border-color: var(--accent-blue);
+            color: var(--text-primary);
+            transform: translateY(-1px);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+            border-color: transparent;
+            color: var(--bg-primary);
+            font-weight: 600;
+            box-shadow: var(--glow-cyan);
+        }
+
+        /* Provider Cards Grid */
+        .providers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .provider-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .provider-card:hover {
+            border-color: var(--accent-cyan);
+            transform: translateY(-4px);
+            box-shadow: var(--glow-cyan), var(--shadow-lg);
+        }
+
+        .provider-header {
+            padding: 1.25rem 1.5rem;
+            background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-card) 100%);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .provider-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .provider-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            background: linear-gradient(135deg, var(--bg-secondary), var(--hover-bg));
+            border: 1px solid var(--border-color);
+        }
+
+        .provider-tier {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            text-transform: uppercase;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .tier-s { background: linear-gradient(135deg, rgba(57,197,207,0.25), rgba(57,197,207,0.1)); color: var(--tier-s); border: 1px solid rgba(57,197,207,0.4); }
+        .tier-a { background: linear-gradient(135deg, rgba(63,185,80,0.25), rgba(63,185,80,0.1)); color: var(--tier-a); border: 1px solid rgba(63,185,80,0.4); }
+        .tier-b { background: linear-gradient(135deg, rgba(210,153,34,0.25), rgba(210,153,34,0.1)); color: var(--tier-b); border: 1px solid rgba(210,153,34,0.4); }
+        .tier-c { background: linear-gradient(135deg, rgba(240,136,62,0.25), rgba(240,136,62,0.1)); color: var(--tier-c); border: 1px solid rgba(240,136,62,0.4); }
+        .tier-d { background: linear-gradient(135deg, rgba(248,81,73,0.25), rgba(248,81,73,0.1)); color: var(--tier-d); border: 1px solid rgba(248,81,73,0.4); }
+
+        .provider-body {
+            padding: 1.5rem;
+        }
+
+        .provider-types {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .type-badge {
+            font-size: 0.75rem;
+            padding: 0.35rem 0.75rem;
+            background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
+            border-radius: 20px;
+            color: var(--text-secondary);
+            font-weight: 500;
+            border: 1px solid var(--border-color);
+            transition: all 0.2s;
+        }
+
+        .type-badge:hover {
+            background: var(--hover-bg);
+            color: var(--text-primary);
+            border-color: var(--accent-blue);
+        }
+
+        .provider-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .provider-meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .provider-meta-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .provider-meta-value {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.875rem;
+            color: var(--text-primary);
+        }
+
+        .provider-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .provider-link {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--accent-blue);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, rgba(88,166,255,0.12), rgba(88,166,255,0.05));
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(88,166,255,0.2);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .provider-link:hover {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-indigo));
+            color: var(--bg-primary);
+            border-color: transparent;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(88,166,255,0.3);
+        }
+
+        .provider-details {
+            padding: 0 1.5rem 1.5rem;
+            display: none;
+        }
+
+        .provider-details.expanded {
+            display: block;
+        }
+
+        .provider-section {
+            margin-bottom: 1rem;
+        }
+
+        .provider-section-title {
+            font-size: 0.75rem;
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .provider-list {
+            list-style: none;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .provider-list li {
+            padding: 0.4rem 0;
+            padding-left: 1.25rem;
+            position: relative;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .provider-list li:last-child {
+            border-bottom: none;
+        }
+
+        .provider-list li::before {
+            content: '›';
+            position: absolute;
+            left: 0;
+            color: var(--accent-cyan);
+            font-weight: 700;
+        }
+
+        .expand-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(145deg, var(--bg-tertiary), var(--bg-secondary));
+            border: 1px solid var(--border-color);
+            border-top: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 0 0 16px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .expand-btn:hover {
+            background: linear-gradient(145deg, var(--hover-bg), var(--bg-tertiary));
+            color: var(--accent-cyan);
+        }
+
+        .expand-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Tables */
+        .table-container {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            background: var(--bg-card);
+            box-shadow: var(--shadow-sm);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 0.875rem;
+        }
+
+        th {
+            background: linear-gradient(145deg, var(--bg-tertiary), var(--bg-secondary));
+            padding: 1rem 1.25rem;
+            text-align: left;
+            font-weight: 600;
+            color: var(--text-primary);
+            border-bottom: 2px solid var(--border-color);
+            white-space: nowrap;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+
+        th:first-child {
+            border-radius: 14px 0 0 0;
+        }
+
+        th:last-child {
+            border-radius: 0 14px 0 0;
+        }
+
+        td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            transition: all 0.2s;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background: var(--hover-bg);
+            color: var(--text-primary);
+        }
+
+        .table-cell-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Use Case Cards */
+        .use-cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .use-case-card {
+            background: linear-gradient(145deg, var(--bg-card), var(--bg-tertiary));
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.75rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .use-case-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-cyan), var(--accent-blue));
+            opacity: 0.7;
+        }
+
+        .use-case-card:hover {
+            border-color: var(--accent-cyan);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .use-case-card:hover::before {
+            opacity: 1;
+            width: 6px;
+        }
+
+        .use-case-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            padding-left: 1rem;
+        }
+
+        .use-case-routing {
+            margin-bottom: 1.25rem;
+            padding-left: 1rem;
+        }
+
+        .routing-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .routing-label {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            min-width: 75px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+        }
+
+        .routing-value {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .routing-avoid {
+            color: var(--accent-red);
+            font-weight: 500;
+        }
+
+        .use-case-reason {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            padding: 1rem 0 0 1rem;
+            border-top: 1px solid var(--border-light);
+            margin-left: 1rem;
+        }
+
+        /* Ecosystem Layers */
+        .layer-card {
+            background: linear-gradient(145deg, var(--bg-card), var(--bg-tertiary));
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.75rem;
+            margin-bottom: 1.25rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .layer-card:hover {
+            border-color: var(--accent-purple);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .layer-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--accent-purple);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .layer-members {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .layer-member {
+            font-size: 0.8rem;
+            padding: 0.4rem 0.85rem;
+            background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
+            border-radius: 20px;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-color);
+            transition: all 0.2s;
+        }
+
+        .layer-member:hover {
+            background: var(--hover-bg);
+            color: var(--text-primary);
+            border-color: var(--accent-purple);
+        }
+
+        /* Warnings */
+        .warning-box {
+            background: linear-gradient(145deg, rgba(248,81,73,0.08), rgba(248,81,73,0.03));
+            border: 1px solid rgba(248,81,73,0.25);
+            border-radius: 14px;
+            padding: 1.5rem;
+            margin-bottom: 1.25rem;
+            transition: all 0.3s ease;
+        }
+
+        .warning-box:hover {
+            border-color: rgba(248,81,73,0.4);
+            transform: translateX(4px);
+        }
+
+        .warning-box.caution {
+            background: linear-gradient(145deg, rgba(240,136,62,0.08), rgba(240,136,62,0.03));
+            border-color: rgba(240,136,62,0.25);
+        }
+
+        .warning-box.caution:hover {
+            border-color: rgba(240,136,62,0.4);
+        }
+
+        .warning-title {
+            font-weight: 700;
+            color: var(--accent-red);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .warning-box.caution .warning-title {
+            color: var(--accent-orange);
+        }
+
+        .warning-text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .nav-search input {
+                width: 200px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav {
+                padding: 0 1rem;
+            }
+            
+            .hero {
+                padding: 3rem 1rem 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+            
+            .section {
+                padding: 2rem 1rem;
+            }
+            
+            .providers-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .use-cases-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .quick-picks-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Highlight for search */
+        .highlight {
+            background: rgba(250, 204, 21, 0.3);
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="#" class="nav-logo">AI API Directory</a>
+            <ul class="nav-links">
+                <li><a href="#quick-picks">Quick Picks</a></li>
+                <li><a href="#providers">Providers</a></li>
+                <li><a href="#comparisons">Comparisons</a></li>
+                <li><a href="#use-cases">Use Cases</a></li>
+                <li><a href="#ecosystem">Ecosystem</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" id="global-search" placeholder="Search providers...">
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>AI API Directory 2026</h1>
+                <p class="hero-subtitle">Comprehensive reference for 75+ free and trial AI API providers. Compare rate limits, features, speed, and find the best provider for your use case.</p>
+                <div class="hero-meta">
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">75+</span>
+                        <span class="hero-stat-label">Total Providers</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">16</span>
+                        <span class="hero-stat-label">Permanent Free</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">18</span>
+                        <span class="hero-stat-label">Trial Credits</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">2026-04-29</span>
+                        <span class="hero-stat-label">Last Updated</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Picks -->
+        <section class="quick-picks" id="quick-picks">
+            <div class="section-content">
+                <h2 class="section-title">Quick Picks</h2>
+                <div class="quick-picks-grid">
+                    <div class="quick-pick-card" onclick="window.location.hash='#google_ai_studio'">
+                        <div class="quick-pick-label">🏆 Best Overall</div>
+                        <div class="quick-pick-value">🧠 Google AI Studio</div>
+                        <div class="quick-pick-desc">1M context, multimodal, generous limits</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">⚡ Fastest Inference</div>
+                        <div class="quick-pick-value">🔷 Cerebras</div>
+                        <div class="quick-pick-desc">~2,600 tokens/sec world record</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">📚 Largest Context</div>
+                        <div class="quick-pick-value">☁️ Cloudflare AI</div>
+                        <div class="quick-pick-desc">10M tokens via Llama 4 Scout</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">🌐 Most Models</div>
+                        <div class="quick-pick-value">🌐 OpenRouter</div>
+                        <div class="quick-pick-desc">25+ free models via single API</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">🔓 Best No-Signup</div>
+                        <div class="quick-pick-value">🌸 Pollinations AI</div>
+                        <div class="quick-pick-desc">Zero friction, FLUX images free</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">🛡️ Best EU/Privacy</div>
+                        <div class="quick-pick-value">🌀 Mistral AI</div>
+                        <div class="quick-pick-desc">GDPR-compliant, 1B tokens/month</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">💰 Best Trial Value</div>
+                        <div class="quick-pick-value">🧩 Kluster AI</div>
+                        <div class="quick-pick-desc">$100 USD free credits</div>
+                    </div>
+                    <div class="quick-pick-card">
+                        <div class="quick-pick-label">💻 Best for Code</div>
+                        <div class="quick-pick-value">🐙 GitHub Models</div>
+                        <div class="quick-pick-desc">GPT-4.1, o3, o4-mini free</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Providers -->
+        <section class="section" id="providers">
+            <div class="section-content">
+                <h2 class="section-title">All Providers</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="S">S Tier</button>
+                    <button class="filter-btn" data-filter="A">A Tier</button>
+                    <button class="filter-btn" data-filter="B">B Tier</button>
+                    <button class="filter-btn" data-filter="C">C Tier</button>
+                    <button class="filter-btn" data-filter="D">D Tier</button>
+                    <button class="filter-btn" data-filter="permanent">Permanent Free</button>
+                    <button class="filter-btn" data-filter="trial">Trial Credits</button>
+                    <button class="filter-btn" data-filter="no-cc">No CC Required</button>
+                </div>
+                <div class="providers-grid" id="providers-grid">
+                    <!-- Provider cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparisons -->
+        <section class="section" id="comparisons">
+            <div class="section-content">
+                <h2 class="section-title">Comparison Tables</h2>
+                
+                <h3 style="font-size: 1.125rem; font-weight: 600; margin: 2rem 0 1rem; color: var(--accent-cyan);">⚡ Speed Ranking</h3>
+                <div class="table-container">
+                    <table id="speed-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Provider</th>
+                                <th>Speed (TPS)</th>
+                                <th>Hardware</th>
+                                <th>Free Model</th>
+                            </tr>
+                        </thead>
+                        <tbody id="speed-tbody">
+                            <!-- Data inserted by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-size: 1.125rem; font-weight: 600; margin: 2rem 0 1rem; color: var(--accent-cyan);">📚 Context Window Ranking</h3>
+                <div class="table-container">
+                    <table id="context-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Provider</th>
+                                <th>Max Context</th>
+                                <th>Model</th>
+                            </tr>
+                        </thead>
+                        <tbody id="context-tbody">
+                            <!-- Data inserted by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-size: 1.125rem; font-weight: 600; margin: 2rem 0 1rem; color: var(--accent-cyan);">🔢 Free Limits Comparison</h3>
+                <div class="table-container">
+                    <table id="limits-table">
+                        <thead>
+                            <tr>
+                                <th>Provider</th>
+                                <th>RPM</th>
+                                <th>RPD</th>
+                                <th>TPM</th>
+                                <th>Monthly</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody id="limits-tbody">
+                            <!-- Data inserted by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-size: 1.125rem; font-weight: 600; margin: 2rem 0 1rem; color: var(--accent-purple);">Feature Matrix</h3>
+                <div class="table-container">
+                    <table id="feature-table">
+                        <thead>
+                            <tr>
+                                <th>Provider</th>
+                                <th>Chat</th>
+                                <th>Code</th>
+                                <th>Vision</th>
+                                <th>Audio</th>
+                                <th>Embed</th>
+                                <th>Fn Call</th>
+                                <th>Stream</th>
+                                <th>Fine-tune</th>
+                                <th>Batch</th>
+                            </tr>
+                        </thead>
+                        <tbody id="feature-tbody">
+                            <!-- Data inserted by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-size: 1.125rem; font-weight: 600; margin: 2rem 0 1rem; color: var(--accent-cyan);">🔌 OpenAI Compatibility</h3>
+                <div class="table-container">
+                    <table id="openai-table">
+                        <thead>
+                            <tr>
+                                <th>Provider</th>
+                                <th>OpenAI Compatible</th>
+                                <th>API Base URL</th>
+                            </tr>
+                        </thead>
+                        <tbody id="openai-tbody">
+                            <!-- Data inserted by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases -->
+        <section class="section" id="use-cases">
+            <div class="section-content">
+                <h2 class="section-title">Use Case Routing</h2>
+                <div class="use-cases-grid" id="use-cases-grid">
+                    <!-- Use case cards inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Ecosystem -->
+        <section class="section" id="ecosystem">
+            <div class="section-content">
+                <h2 class="section-title">Ecosystem Layers</h2>
+                <div id="ecosystem-layers">
+                    <!-- Layer cards inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Warnings -->
+        <section class="section" id="warnings">
+            <div class="section-content">
+                <h2 class="section-title">Warnings & Caveats</h2>
+                <div id="warnings-container">
+                    <!-- Warning boxes inserted by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Provider Data
+        const providers = [
+            {id:"google_ai_studio",name:"Google AI Studio (Gemini)",tier:"S",type:["chat","vision","audio","embeddings","code","image_gen"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:15,rpd:1000,tpm:250000,tpd:null,tokens_free_total:"unlimited",context_window:1000000,speed_tps:100,speed_rank:6,stability:"high",data_privacy:"us_only",region:"GLOBAL",models_available:["gemini-2.0-flash","gemini-2.0-flash-lite","gemini-1.5-pro","gemini-1.5-flash","text-embedding-004","imagen-3"],capabilities:{function_calling:true,streaming:true,batch_api:true,fine_tuning:false,vision:true,audio_input:true,audio_output:false,json_mode:true,system_prompt:true},strengths:["Largest free context window (1M tokens)","Best free multimodal model","Generous 1000 RPD","Excellent documentation","Native function calling"],weaknesses:["Data used for Google model training","US-only data residency","Rate limits drop to 2 RPM on some models"],best_use_cases:["Long document analysis","Multimodal pipelines","Production pilots","Agentic systems"],api_base_url:"https://generativelanguage.googleapis.com/v1beta",docs_url:"https://ai.google.dev/gemini-api/docs",console_url:"https://aistudio.google.com"},
+            {id:"groq",name:"Groq",tier:"S",type:["chat","audio","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:30,rpd:14400,tpm:6000,tokens_free_total:"unlimited",context_window:131072,speed_tps:500,speed_rank:2,stability:"high",data_privacy:"us_only",region:"US",models_available:["llama-3.3-70b-versatile","llama-3.1-8b-instant","llama3-70b-8192","whisper-large-v3","whisper-large-v3-turbo","llama-3.2-11b-vision-preview"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:true,audio_output:false,json_mode:true,system_prompt:true},hardware:"LPU (Language Processing Unit)",strengths:["Fastest publicly available inference (~500 TPS)","14,400 requests/day free","Best free Whisper ASR","OpenAI-compatible API","Very low TTFT"],weaknesses:["No embeddings API","Limited model selection vs OpenRouter","8K TPM limit on free tier"],best_use_cases:["Real-time chat bots","Voice/speech applications","Latency-sensitive applications"],api_base_url:"https://api.groq.com/openai/v1",docs_url:"https://console.groq.com/docs",openai_compatible:true},
+            {id:"openrouter",name:"OpenRouter",tier:"S",type:["chat","vision","code","embeddings"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:20,rpd:500,tokens_free_total:null,context_window:262144,stability:"high",data_privacy:"us_only",region:"GLOBAL",free_models:["google/gemini-2.0-flash-exp:free","meta-llama/llama-3.3-70b-instruct:free","deepseek/deepseek-r1:free","qwen/qwen3-235b-a22b:free"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:false,embeddings:false,json_mode:true,system_prompt:true},strengths:["Single API key for 25+ free models","Best model diversity","Access to DeepSeek R1 free","OpenAI-compatible SDK"],weaknesses:["Only 20 RPM and ~500 RPD","Proxied — adds latency","Free models may have context degraded"],best_use_cases:["Model experimentation","Comparing multiple LLMs","Prototyping"],api_base_url:"https://openrouter.ai/api/v1",docs_url:"https://openrouter.ai/docs",openai_compatible:true},
+            {id:"cerebras",name:"Cerebras Inference",tier:"A",type:["chat","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:30,rpd:14400,tpd:1000000,tokens_free_total:"unlimited",context_window:128000,speed_tps:2600,speed_rank:1,stability:"high",data_privacy:"us_only",region:"US",models_available:["llama-3.3-70b","llama3.1-8b","llama-4-scout-17b-16e-instruct"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:false,audio_input:false,json_mode:true,system_prompt:true},hardware:"Cerebras WSE-3 (Wafer Scale Engine)",strengths:["Fastest LLM inference on the planet","14,400 requests/day","1M tokens/day budget","OpenAI-compatible API"],weaknesses:["No vision, audio, or embeddings","Limited model selection","Short context on some models"],best_use_cases:["Latency-critical applications","Real-time summarization","Chatbots"],api_base_url:"https://api.cerebras.ai/v1",docs_url:"https://inference-docs.cerebras.ai",openai_compatible:true},
+            {id:"nvidia_nim",name:"NVIDIA NIM",tier:"A",type:["chat","vision","embeddings","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:40,tokens_free_total:null,context_window:262144,speed_tps:200,speed_rank:4,stability:"high",data_privacy:"us_only",region:"US",models_available:["nvidia/nemotron-70b-instruct","meta/llama-3.3-70b-instruct","deepseek-ai/deepseek-r1","google/gemma-3-27b-it"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:false,embeddings:true,json_mode:true,system_prompt:true},strengths:["No daily request cap (only RPM limit)","100+ models via single API","Access to largest free models","Enterprise H100 infrastructure"],weaknesses:["40 RPM is moderate","NVIDIA account required","No audio modality"],best_use_cases:["High-quality production inference","Large parameter model access","Research"],api_base_url:"https://integrate.api.nvidia.com/v1",docs_url:"https://docs.api.nvidia.com",console_url:"https://build.nvidia.com",openai_compatible:true},
+            {id:"cloudflare_workers_ai",name:"Cloudflare Workers AI",tier:"A",type:["chat","vision","embeddings","image_gen"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:100,tokens_free_total:null,context_window:10000000,speed_tps:150,speed_rank:5,stability:"high",data_privacy:"gdpr",region:"EDGE",free_tier:"10,000 neurons/day",models_available:["@cf/meta/llama-4-scout-17b-16e-instruct","@cf/meta/llama-3.3-70b-instruct-fp8-fast","@cf/baai/bge-large-en-v1.5","@cf/stabilityai/stable-diffusion-xl-base-1.0"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:false,embeddings:true,image_generation:true,json_mode:true,system_prompt:true},strengths:["Unique edge-distributed inference","10M token context via Llama 4 Scout","Free image generation","GDPR compliant"],weaknesses:["'Neurons' unit is opaque","Not purely OpenAI-compatible","Limited to Cloudflare's model list"],best_use_cases:["Edge AI applications","Cloudflare Workers integrations","Ultra-long context tasks"],api_base_url:"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/",docs_url:"https://developers.cloudflare.com/workers-ai/"},
+            {id:"sambanova",name:"SambaNova Systems",tier:"A",type:["chat","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:3,rpm:60,tokens_free_total:null,context_window:1000000,speed_tps:400,speed_rank:3,stability:"medium",data_privacy:"us_only",region:"US",models_available:["Meta-Llama-3.3-70B-Instruct","Meta-Llama-3.1-405B-Instruct","DeepSeek-R1-Distill-Llama-70B"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:false,audio_input:false,json_mode:true,system_prompt:true},hardware:"RDU (Reconfigurable Dataflow Unit)",strengths:["Third-fastest inference","1M context","Free","No CC required"],weaknesses:["Limited model selection","No vision/audio/embeddings"],api_base_url:"https://api.sambanova.ai/v1",openai_compatible:true},
+            {id:"deepseek",name:"DeepSeek",tier:"A",type:["chat","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,tokens_free_total:5000000,context_window:128000,stability:"medium",data_privacy:"cn_law",region:"CN",models:["deepseek-chat","deepseek-reasoner","deepseek-coder"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false},strengths:["Best reasoning model (R1 rivals o1)","Extremely cost-effective after trial","Strong code generation"],api_base_url:"https://api.deepseek.com/v1",openai_compatible:true},
+            {id:"mistral_ai",name:"Mistral AI",tier:"B",type:["chat","code","embeddings","vision"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:5,tokens_free_total:1000000000,context_window:256000,speed_tps:80,speed_rank:9,stability:"high",data_privacy:"gdpr",region:"EU",models_available:["mistral-large-latest","codestral-latest","mistral-embed","pixtral-large-latest"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:false,embeddings:true,json_mode:true,system_prompt:true},strengths:["GDPR-compliant by default","1 billion tokens/month","256K context","Strong code generation (Codestral)"],weaknesses:["Only ~5 RPM on free tier","Non-commercial use only on free tier","No audio support"],best_use_cases:["EU-regulated applications","Code generation","Long-context documents","GDPR workloads"],api_base_url:"https://api.mistral.ai/v1",docs_url:"https://docs.mistral.ai",openai_compatible:true},
+            {id:"hugging_face_inference",name:"Hugging Face Inference API",tier:"B",type:["chat","vision","audio","embeddings","image_gen","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:10,rpd:1000,speed_tps:30,speed_rank:10,stability:"medium",data_privacy:"us_only",region:"US",models_available:["meta-llama/Llama-3.3-70B-Instruct","openai/whisper-large-v3","stabilityai/stable-diffusion-xl-base-1.0"],capabilities:{function_calling:false,streaming:true,batch_api:false,fine_tuning:true,vision:true,audio_input:true,embeddings:true,image_generation:true},strengths:["Widest model selection","All modalities in one API","Fine-tuning pipeline"],weaknesses:["Cold starts","Slow inference (~30 TPS)","Only 1000 req/day"],api_base_url:"https://api-inference.huggingface.co/models/",docs_url:"https://huggingface.co/docs/api-inference"},
+            {id:"github_models",name:"GitHub Models",tier:"B",type:["chat","code","vision"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,rpm:10,rpd:150,context_window:1000000,stability:"high",data_privacy:"us_only",region:"US",models_available:["gpt-4.1","o3","o4-mini","gpt-4o","claude-3.5-sonnet","deepseek/DeepSeek-R1"],capabilities:{function_calling:true,streaming:true,batch_api:false,fine_tuning:false,vision:true,audio_input:false,json_mode:true,system_prompt:true},strengths:["Access to GPT-4.1, o3, o4-mini free","Access to Claude 3.5 Sonnet","1M context on GPT-4.1","OpenAI-compatible API"],weaknesses:["Only 150 RPD — very restrictive","Requires GitHub account","No embeddings"],api_base_url:"https://models.inference.ai.azure.com",docs_url:"https://docs.github.com/en/github-models",openai_compatible:true},
+            {id:"cohere",name:"Cohere",tier:"B",type:["chat","embeddings","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,monthly_request_limit:1000,context_window:256000,stability:"high",data_privacy:"us_only",region:"US",models_available:["command-r-plus","command-r","embed-english-v3.0","rerank-english-v3.0"],capabilities:{function_calling:true,streaming:true,batch_api:true,fine_tuning:true,vision:false,audio_input:false,embeddings:true,reranking:true,json_mode:true,system_prompt:true},strengths:["Best free embeddings API","Reranking API (unique)","256K context","RAG-optimized models"],weaknesses:["1000 requests/month is very low","Non-commercial restriction","No vision modality"],api_base_url:"https://api.cohere.com/v1",docs_url:"https://docs.cohere.com"},
+            {id:"pollinations_ai",name:"Pollinations AI",tier:"C",type:["chat","image_gen","audio"],free_type:"anonymous",signup_required:false,cc_required:false,api_key_required:false,friction_score:1,rpm:4,speed_tps:20,speed_rank:11,stability:"medium",data_privacy:"no_policy",region:"GLOBAL",models_available:["openai","mistral","llama","flux","flux-realism","sdxl","bark"],capabilities:{function_calling:false,streaming:false,vision:false,image_generation:true,audio_output:true,no_auth:true},strengths:["Zero friction — no account, no key","Free FLUX image generation","Can call via URL (GET request)","Community-funded"],weaknesses:["1 req/15 seconds — extremely slow","No privacy guarantees","Unstable"],best_use_cases:["Hackathons","Quick demos","Free image generation"],api_base_url:"https://text.pollinations.ai/"},
+            {id:"together_ai",name:"Together AI",tier:"A",type:["chat","vision","audio","embeddings","code"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,credits_usd:25,credits_expire:true,stability:"high",data_privacy:"us_only",region:"US",models_available:["meta-llama/Llama-3.3-70B-Instruct-Turbo","deepseek-ai/DeepSeek-R1","Qwen/Qwen2.5-72B-Instruct-Turbo"],capabilities:{fine_tuning:true,vision:true,embeddings:true},api_base_url:"https://api.together.xyz/v1",openai_compatible:true},
+            {id:"fireworks_ai",name:"Fireworks AI",tier:"A",type:["chat","vision","audio","embeddings","code"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,credits_usd:1,credits_expire:true,speed_tps:120,speed_rank:7,stability:"high",data_privacy:"us_only",region:"US",api_base_url:"https://api.fireworks.ai/inference/v1",openai_compatible:true},
+            {id:"deepinfra",name:"DeepInfra",tier:"C",type:["chat","vision","audio","embeddings","image_gen"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:false,friction_score:2,stability:"medium",data_privacy:"us_only",region:"US",models_available:["meta-llama/Llama-3.3-70B-Instruct","deepseek-ai/DeepSeek-R1","black-forest-labs/FLUX.1-schnell"],api_base_url:"https://api.deepinfra.com/v1/openai",openai_compatible:true},
+            {id:"kluster_ai",name:"Kluster AI",tier:"B",type:["chat","code"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,credits_usd:100,credits_expire:true,approx_tokens:167000000,stability:"medium",data_privacy:"us_only",region:"US"},
+            {id:"leonardo_ai",name:"Leonardo AI",tier:"B",type:["image_gen"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,daily_image_limit:150,credits_expire:false,stability:"high",data_privacy:"us_only",region:"US",models_available:["Leonardo Diffusion XL","AlbedoBase XL","PhotoReal","Kino XL"]},
+            {id:"replicate",name:"Replicate",tier:"B",type:["chat","vision","audio","image_gen","video_gen"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,stability:"high",data_privacy:"us_only",region:"US",key_free_models:["FLUX.1","Stable Diffusion 3","Llama 3","Whisper","MusicGen"]},
+            {id:"modal",name:"Modal",tier:"B",type:["compute"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,credits_usd:30,credits_expire:false,stability:"high",data_privacy:"us_only",region:"US",note:"Serverless GPU compute — deploy ANY HuggingFace model"},
+            {id:"alibaba_model_studio",name:"Alibaba Model Studio (DashScope)",tier:"B",type:["chat","vision","embeddings","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:3,tokens_free_total:1000000,credits_expire:true,context_window:1000000,stability:"medium",data_privacy:"cn_law",region:"CN",models_available:["qwen-max","qwen-plus","qwen-turbo","qwen-long","qwen-vl-plus"]},
+            {id:"siliconcloud",name:"SiliconCloud",tier:"B",type:["chat","vision","embeddings","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,tokens_free_total:2000000,credits_expire:true,stability:"medium",data_privacy:"cn_law",region:"CN"},
+            {id:"modelscope",name:"ModelScope (Alibaba)",tier:"C",type:["chat","vision","embeddings","code"],free_type:"permanent",signup_required:true,cc_required:false,api_key_required:true,friction_score:4,rpm:10,rpd:2000,stability:"medium",data_privacy:"cn_law",region:"CN",friction_note:"Requires real-name verification (Chinese ID)",api_base_url:"https://modelscope.cn/api/"},
+            {id:"llm7_io",name:"LLM7.io",tier:"C",type:["chat"],free_type:"anonymous",signup_required:false,cc_required:false,api_key_required:false,friction_score:1,rpm:30,speed_tps:40,stability:"low",data_privacy:"no_policy",region:"UNKNOWN",api_base_url:"https://api.llm7.io/v1",openai_compatible:true},
+            {id:"novita_ai",name:"Novita AI",tier:"C",type:["chat","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,credits_expire:true,stability:"medium",data_privacy:"unknown",region:"US"},
+            {id:"hyperbolic",name:"Hyperbolic",tier:"B",type:["chat","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,credits_usd:5,credits_expire:true,stability:"medium",data_privacy:"us_only",region:"US"},
+            {id:"nebius_ai",name:"Nebius AI",tier:"B",type:["chat","vision","code"],free_type:"trial_credits",signup_required:true,cc_required:true,api_key_required:true,friction_score:3,tokens_free_total:1000000,credits_expire:true,stability:"medium",data_privacy:"gdpr",region:"EU"},
+            {id:"blockrun_ai",name:"BlockRun AI",tier:"C",type:["chat","code","compute"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,credits_expire:true,stability:"medium",data_privacy:"us_only",region:"US",api_base_url:"https://blockrun.ai/api",docs_url:"https://blockrun.ai/docs"},
+            {id:"alltoken_ai",name:"AllToken AI",tier:"C",type:["chat","vision","code"],free_type:"trial_credits",signup_required:true,cc_required:false,api_key_required:true,friction_score:2,stability:"medium",data_privacy:"us_only",region:"US",api_base_url:"https://alltoken.ai/api",docs_url:"https://alltoken.ai/docs"}
+        ];
+
+        function getProviderName(id){const p=providers.find(p=>p.id===id);return p?p.name:id}
+        function formatNumber(num){if(!num||num==="unlimited"||num==="null"||num==="-")return"-";if(typeof num==="number"){if(num>=1000000)return(num/1000000).toFixed(1)+"M";if(num>=1000)return(num/1000).toFixed(0)+"K";return num.toString()}return num}
+
+        const providerIcons={
+            "google_ai_studio":"🧠","groq":"⚡","openrouter":"🌐","cerebras":"🔷","nvidia_nim":"🟢",
+            "cloudflare_workers_ai":"☁️","sambanova":"🔶","deepseek":"🐋","mistral_ai":"🌀","hugging_face_inference":"🤗",
+            "github_models":"🐙","cohere":"🔗","pollinations_ai":"🌸","together_ai":"🤝","fireworks_ai":"🎆",
+            "deepinfra":"🔧","kluster_ai":"🧩","leonardo_ai":"🎨","replicate":"🔄","modal":"💻",
+            "alibaba_model_studio":"📦","siliconcloud":"☁️","modelscope":"🔭","llm7_io":"📡","novita_ai":"⭐",
+            "hyperbolic":"📈","nebius_ai":"🛡️","blockrun_ai":"🏃","alltoken_ai":"🪙"
+        };
+
+        function createProviderCard(provider){
+            const icon=providerIcons[provider.id]||"🔌";
+            const typeBadges=provider.type?provider.type.map(t=>`<span class="type-badge">${t}</span>`).join(""):"";
+            const models=provider.models_available?provider.models_available.slice(0,4):[];
+            const modelsList=models.map(m=>`<li>${m}</li>`).join("");
+            const strengths=provider.strengths?provider.strengths.slice(0,3).map(s=>`<li>${s}</li>`).join(""):"";
+            const weaknesses=provider.weaknesses?provider.weaknesses.slice(0,2).map(w=>`<li>${w}</li>`).join(""):"";
+            const links=[];
+            if(provider.docs_url)links.push(`<a href="${provider.docs_url}" target="_blank" class="provider-link">📚 Docs</a>`);
+            if(provider.console_url)links.push(`<a href="${provider.console_url}" target="_blank" class="provider-link">🖥️ Console</a>`);
+            if(provider.api_base_url)links.push(`<a href="${provider.api_base_url}" target="_blank" class="provider-link">🔌 API</a>`);
+            const ccBadge=provider.cc_required===false?'<span style="color:var(--accent-green);font-size:0.75rem;font-weight:500">✓ No CC Required</span>':'';
+            const noSignupBadge=provider.signup_required===false?'<span style="color:var(--accent-cyan);font-size:0.75rem;font-weight:500;margin-left:0.75rem">✓ No Signup</span>':'';
+            return`<div class="provider-card" data-tier="${provider.tier}" data-free-type="${provider.free_type}" data-cc-required="${!provider.cc_required}" data-name="${provider.name.toLowerCase()} ${provider.id.toLowerCase()}"><div class="provider-header"><div style="display:flex;align-items:center;gap:0.75rem"><div class="provider-icon">${icon}</div><div><div class="provider-name">${provider.name}</div><div style="margin-top:0.35rem">${ccBadge}${noSignupBadge}</div></div></div><span class="provider-tier tier-${provider.tier.toLowerCase()}">${provider.tier}</span></div><div class="provider-body"><div class="provider-types">${typeBadges}</div><div class="provider-meta"><div class="provider-meta-item"><span class="provider-meta-label">Free Type</span><span class="provider-meta-value" style="text-transform:capitalize">${provider.free_type.replace(/_/g," ")}</span></div><div class="provider-meta-item"><span class="provider-meta-label">RPM / RPD</span><span class="provider-meta-value">${formatNumber(provider.rpm)} / ${formatNumber(provider.rpd)}</span></div><div class="provider-meta-item"><span class="provider-meta-label">Context</span><span class="provider-meta-value">${formatNumber(provider.context_window)}</span></div><div class="provider-meta-item"><span class="provider-meta-label">Speed</span><span class="provider-meta-value">${provider.speed_tps||"-"} TPS</span></div></div><div class="provider-links">${links.join("")}</div></div><div class="provider-details" id="details-${provider.id}">${models.length?`<div class="provider-section"><div class="provider-section-title">Top Models</div><ul class="provider-list">${modelsList}</ul></div>`:""}${strengths?`<div class="provider-section"><div class="provider-section-title">Strengths</div><ul class="provider-list">${strengths}</ul></div>`:""}${weaknesses?`<div class="provider-section"><div class="provider-section-title">Weaknesses</div><ul class="provider-list">${weaknesses}</ul></div>`:""}${provider.best_use_cases?`<div class="provider-section"><div class="provider-section-title">Best For</div><ul class="provider-list">${provider.best_use_cases.slice(0,3).map(u=>`<li>${u}</li>`).join("")}</ul></div>`:""}</div><button class="expand-btn" onclick="toggleDetails('${provider.id}')">▼ Show Details</button></div>`
+        }
+
+        function toggleDetails(id){const details=document.getElementById(`details-${id}`);details.classList.toggle("expanded");const btn=details.nextElementSibling;btn.textContent=details.classList.contains("expanded")?"▲ Hide Details":"▼ Show Details"}
+
+        function renderProviders(filter="all"){
+            const grid=document.getElementById("providers-grid");let filtered=providers;
+            if(filter==="no-cc")filtered=providers.filter(p=>p.cc_required===false);
+            else if(filter==="permanent")filtered=providers.filter(p=>p.free_type==="permanent");
+            else if(filter==="trial")filtered=providers.filter(p=>p.free_type==="trial_credits");
+            else if(["S","A","B","C","D"].includes(filter))filtered=providers.filter(p=>p.tier===filter);
+            grid.innerHTML=filtered.map(createProviderCard).join("")
+        }
+
+        const speedRanking=[{rank:1,provider:"cerebras",speed_tps:2600,hardware:"Cerebras WSE-3 (wafer)",model:"Llama 3.3 70B"},{rank:2,provider:"groq",speed_tps:500,hardware:"LPU (custom silicon)",model:"Llama 3.3 70B"},{rank:3,provider:"sambanova",speed_tps:400,hardware:"RDU (custom silicon)",model:"Llama 3.1 405B"},{rank:4,provider:"nvidia_nim",speed_tps:200,hardware:"H100 GPU cluster",model:"Nemotron 70B"},{rank:5,provider:"cloudflare_workers_ai",speed_tps:150,hardware:"Edge GPU nodes",model:"Llama 4 Scout"},{rank:6,provider:"fireworks_ai",speed_tps:120,hardware:"A100/H100 GPUs",model:"Llama 3.1 70B"},{rank:7,provider:"google_ai_studio",speed_tps:100,hardware:"TPU v5",model:"Gemini 2.0 Flash"},{rank:8,provider:"mistral_ai",speed_tps:80,hardware:"EU cluster",model:"Mistral Large 3"},{rank:9,provider:"hugging_face_inference",speed_tps:30,hardware:"Shared A10 GPUs",model:"Llama 3.3 70B"},{rank:10,provider:"pollinations_ai",speed_tps:20,hardware:"Unknown",model:"Llama 3 / FLUX"}];
+        const contextRanking=[{rank:1,provider:"cloudflare_workers_ai",max_context:"10,000,000",model:"Llama 4 Scout"},{rank:2,provider:"google_ai_studio",max_context:"1,000,000",model:"Gemini 1.5 Pro / 2.0 Flash"},{rank:3,provider:"sambanova",max_context:"1,000,000",model:"Selected models"},{rank:4,provider:"github_models",max_context:"1,000,000",model:"GPT-4.1"},{rank:5,provider:"nvidia_nim",max_context:"262,144",model:"Various"},{rank:6,provider:"openrouter",max_context:"262,144",model:"Various"},{rank:7,provider:"mistral_ai",max_context:"256,000",model:"Mistral Large"},{rank:8,provider:"cohere",max_context:"256,000",model:"Command R+"},{rank:9,provider:"groq",max_context:"131,072",model:"Llama 3.1 8B/70B"},{rank:10,provider:"deepseek",max_context:"128,000",model:"V3 / R1"},{rank:11,provider:"cerebras",max_context:"128,000",model:"Llama 3.3 70B"}];
+        const limitsComparison=[{provider:"google_ai_studio",rpm:15,rpd:1000,tpm:250000,monthly:"unlimited",notes:"1000 RPD is generous"},{provider:"groq",rpm:30,rpd:14400,tpm:6000,monthly:"unlimited",notes:"Best RPD free tier"},{provider:"cerebras",rpm:30,rpd:14400,tpm:"-",monthly:"~30M",notes:"1M tokens/day"},{provider:"nvidia_nim",rpm:40,rpd:"no cap",tpm:"no cap",monthly:"unlimited",notes:"Only RPM limit"},{provider:"cloudflare_workers_ai",rpm:100,rpd:"-",tpm:"-",monthly:"10K neurons/day",notes:"Neuron unit ≠ tokens"},{provider:"mistral_ai",rpm:5,rpd:"-",tpm:"-",monthly:"1B tokens",notes:"Very low RPM"},{provider:"openrouter",rpm:20,rpd:500,tpm:"-",monthly:"varies",notes:"500 RPD limit"},{provider:"hugging_face_inference",rpm:10,rpd:1000,tpm:"-",monthly:"varies",notes:"Cold starts hurt"},{provider:"github_models",rpm:10,rpd:150,tpm:"-",monthly:"varies",notes:"Very low RPD"},{provider:"cohere",rpm:"-",rpd:"-",tpm:"-",monthly:"1K req/month",notes:"Non-commercial only"},{provider:"pollinations_ai",rpm:4,rpd:"-",tpm:"-",monthly:"-",notes:"1 req/15 seconds"},{provider:"sambanova",rpm:60,rpd:"-",tpm:"-",monthly:"-",notes:"No daily cap"}];
+        const featureMatrix=[{provider:"google_ai_studio",chat:"Y",code:"Y",vision:"Y",audio:"Y",embed:"Y",fn_call:"Y",stream:"Y",finetune:"N",batch:"Y"},{provider:"groq",chat:"Y",code:"Y",vision:"Y",audio:"Y",embed:"N",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"cerebras",chat:"Y",code:"Y",vision:"N",audio:"N",embed:"N",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"openrouter",chat:"Y",code:"Y",vision:"Y",audio:"P",embed:"N",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"mistral_ai",chat:"Y",code:"Y",vision:"Y",audio:"N",embed:"Y",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"nvidia_nim",chat:"Y",code:"Y",vision:"Y",audio:"N",embed:"Y",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"cloudflare_workers_ai",chat:"Y",code:"Y",vision:"Y",audio:"N",embed:"Y",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"hugging_face_inference",chat:"Y",code:"Y",vision:"Y",audio:"Y",embed:"Y",fn_call:"P",stream:"Y",finetune:"Y",batch:"N"},{provider:"github_models",chat:"Y",code:"Y",vision:"Y",audio:"N",embed:"N",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"cohere",chat:"Y",code:"Y",vision:"N",audio:"N",embed:"Y",fn_call:"Y",stream:"Y",finetune:"Y",batch:"Y"},{provider:"deepseek",chat:"Y",code:"Y",vision:"N",audio:"N",embed:"N",fn_call:"Y",stream:"Y",finetune:"N",batch:"N"},{provider:"pollinations_ai",chat:"Y",code:"N",vision:"N",audio:"Y",embed:"N",fn_call:"N",stream:"N",finetune:"N",batch:"N"}];
+        const openaiCompatibility=[{provider:"groq",compatible:true,url:"https://api.groq.com/openai/v1"},{provider:"cerebras",compatible:true,url:"https://api.cerebras.ai/v1"},{provider:"mistral_ai",compatible:true,url:"https://api.mistral.ai/v1"},{provider:"nvidia_nim",compatible:true,url:"https://integrate.api.nvidia.com/v1"},{provider:"openrouter",compatible:true,url:"https://openrouter.ai/api/v1"},{provider:"github_models",compatible:true,url:"https://models.inference.ai.azure.com"},{provider:"together_ai",compatible:true,url:"https://api.together.xyz/v1"},{provider:"fireworks_ai",compatible:true,url:"https://api.fireworks.ai/inference/v1"},{provider:"deepinfra",compatible:true,url:"https://api.deepinfra.com/v1/openai"},{provider:"sambanova",compatible:true,url:"https://api.sambanova.ai/v1"},{provider:"deepseek",compatible:true,url:"https://api.deepseek.com/v1"},{provider:"google_ai_studio",compatible:"partial",url:"https://generativelanguage.googleapis.com/v1beta"},{provider:"hugging_face_inference",compatible:"partial",url:"https://api-inference.huggingface.co/models/"},{provider:"cloudflare_workers_ai",compatible:false,url:"https://api.cloudflare.com/..."},{provider:"cohere",compatible:false,url:"https://api.cohere.com/v1"},{provider:"pollinations_ai",compatible:false,url:"https://text.pollinations.ai/"}];
+
+        function renderTables(){
+            document.getElementById("speed-tbody").innerHTML=speedRanking.map(r=>`<tr><td class="table-cell-mono">${r.rank}</td><td>${getProviderName(r.provider)}</td><td class="table-cell-mono">${r.speed_tps}</td><td>${r.hardware}</td><td>${r.model}</td></tr>`).join("");
+            document.getElementById("context-tbody").innerHTML=contextRanking.map(r=>`<tr><td class="table-cell-mono">${r.rank}</td><td>${getProviderName(r.provider)}</td><td class="table-cell-mono">${r.max_context}</td><td>${r.model}</td></tr>`).join("");
+            document.getElementById("limits-tbody").innerHTML=limitsComparison.map(r=>`<tr><td>${getProviderName(r.provider)}</td><td class="table-cell-mono">${r.rpm}</td><td class="table-cell-mono">${r.rpd}</td><td class="table-cell-mono">${r.tpm}</td><td class="table-cell-mono">${r.monthly}</td><td>${r.notes}</td></tr>`).join("");
+            document.getElementById("feature-tbody").innerHTML=featureMatrix.map(r=>`<tr><td>${getProviderName(r.provider)}</td><td class="table-cell-mono">${r.chat}</td><td class="table-cell-mono">${r.code}</td><td class="table-cell-mono">${r.vision}</td><td class="table-cell-mono">${r.audio}</td><td class="table-cell-mono">${r.embed}</td><td class="table-cell-mono">${r.fn_call}</td><td class="table-cell-mono">${r.stream}</td><td class="table-cell-mono">${r.finetune}</td><td class="table-cell-mono">${r.batch}</td></tr>`).join("");
+            document.getElementById("openai-tbody").innerHTML=openaiCompatibility.map(r=>`<tr><td>${getProviderName(r.provider)}</td><td class="table-cell-mono">${r.compatible===true?"✓ Yes":r.compatible==="partial"?"~ Partial":"✗ No"}</td><td class="table-cell-mono" style="font-size:0.75rem">${r.url}</td></tr>`).join("")
+        }
+
+        const useCases=[{id:"real_time_chatbot",title:"Real-Time Chatbot",primary:"groq",secondary:"cerebras",tertiary:"sambanova",avoid:["hugging_face_inference","pollinations_ai"],reason:"Groq (500 TPS) and Cerebras (2600 TPS) offer sub-second responses. 14,400 req/day free is sufficient for most bots. Avoid HF due to cold starts; avoid Pollinations due to 1 req/15s limit.",required_features:["streaming","low_latency"],recommended_model:"llama-3.3-70b-versatile (groq)"},{id:"long_document_analysis",title:"Long Document Analysis",primary:"google_ai_studio",secondary:"cloudflare_workers_ai",tertiary:"sambanova",avoid:["cohere","github_models"],reason:"Google AI Studio offers 1M token context free. Cloudflare AI offers 10M token context via Llama 4 Scout. Cohere only 1K req/month; GitHub Models only 150 RPD.",required_features:["large_context"],recommended_model:"gemini-2.0-flash (google) or llama-4-scout (cloudflare)"},{id:"code_generation",title:"Code Generation",primary:"github_models",secondary:"mistral_ai",tertiary:"google_ai_studio",avoid:["pollinations_ai"],reason:"GitHub Models gives access to GPT-4.1 and o4-mini free (normally $$$). Mistral Codestral is specialized for code. Avoid community APIs for production.",required_features:["code_completion","function_calling"],recommended_model:"gpt-4.1 (github) or codestral-latest (mistral)"},{id:"image_understanding_vision",title:"Image Understanding (Vision)",primary:"google_ai_studio",secondary:"groq",tertiary:"openrouter",avoid:["cerebras","sambanova","cohere"],reason:"Gemini 2.0 Flash is best-in-class vision on free tier. Groq offers Llama 3.2 Vision free. Cerebras, SambaNova, Cohere have no vision capability.",required_features:["vision"],recommended_model:"gemini-2.0-flash (google) or llama-3.2-90b-vision (groq)"},{id:"speech_to_text",title:"Speech-to-Text (ASR)",primary:"groq",secondary:"hugging_face_inference",avoid:["cerebras","mistral_ai","cohere"],reason:"Groq serves Whisper Large v3 at ~500 TPS — fastest ASR available free. HF offers same model but with cold starts.",required_features:["audio_input"],recommended_model:"whisper-large-v3 (groq)"},{id:"embeddings_and_rag",title:"Embeddings & RAG",primary:"cohere",secondary:"mistral_ai",tertiary:"nvidia_nim",avoid:["groq","cerebras","sambanova"],reason:"Cohere has dedicated embedding and reranking models. Mistral-embed offers 1B tokens/month. Speed providers have no embedding capability.",required_features:["embeddings"],recommended_model:"embed-english-v3.0 (cohere) or mistral-embed (mistral)"},{id:"no_signup_prototype",title:"No-Signup Prototyping",primary:"pollinations_ai",secondary:"llm7_io",avoid:["all_providers_requiring_account"],reason:"Zero friction — call API with no account, no key, no signup. Warning: No privacy guarantees. Rate limited. Unstable.",recommended_model:"openai (pollinations proxy)"},{id:"eu_gdpr_compliance",title:"EU/GDPR Compliance",primary:"mistral_ai",secondary:"nebius_ai",avoid:["google_ai_studio","groq","deepseek","modelscope"],reason:"Mistral AI is EU-hosted (France), GDPR-compliant by default. Nebius is Netherlands-based. US/CN providers not suitable for EU data.",required_features:["eu_data_residency"],recommended_model:"mistral-large-latest (mistral)"},{id:"high_volume_production",title:"High-Volume Production",primary:"nvidia_nim",secondary:"mistral_ai",avoid:["pollinations_ai","llm7_io"],reason:"NVIDIA NIM has no daily cap (only 40 RPM). Mistral offers 1B tokens/month. Community APIs have no SLA.",required_features:["stability","high_reliability","no_daily_cap"]},{id:"model_experimentation",title:"Model Experimentation",primary:"openrouter",secondary:"cloudflare_workers_ai",avoid:["cerebras"],reason:"OpenRouter gives 25+ free models via single API key. Cloudflare AI gives access to diverse model catalog.",required_features:["model_variety"]},{id:"image_generation",title:"Image Generation",primary:"pollinations_ai",secondary:"cloudflare_workers_ai",tertiary:"leonardo_ai",avoid:["cerebras"],reason:"Pollinations offers FLUX.1 free with no key. Cloudflare offers SDXL. Leonardo AI gives 150 images/day permanently.",required_features:["image_generation"],recommended_model:"flux (pollinations) or stable-diffusion-xl-lightning (cloudflare)"},{id:"reasoning_and_math",title:"Reasoning & Math",primary:"deepseek",secondary:"openrouter",tertiary:"github_models",avoid:["pollinations_ai"],reason:"DeepSeek R1 (671B) is the best reasoning model on free/trial tier. OpenRouter serves R1 free. o3/o4-mini on GitHub Models.",required_features:["chain_of_thought","high_parameter_count"],recommended_model:"deepseek-reasoner (deepseek)"}];
+
+        function renderUseCases(){document.getElementById("use-cases-grid").innerHTML=useCases.map(u=>`<div class="use-case-card"><div class="use-case-title">${u.title}</div><div class="use-case-routing"><div class="routing-item"><span class="routing-label">Primary:</span><span class="routing-value">${getProviderName(u.primary)}</span></div>${u.secondary?`<div class="routing-item"><span class="routing-label">Secondary:</span><span class="routing-value">${getProviderName(u.secondary)}</span></div>`:""}${u.tertiary?`<div class="routing-item"><span class="routing-label">Tertiary:</span><span class="routing-value">${getProviderName(u.tertiary)}</span></div>`:""}${u.avoid&&u.avoid.length?`<div class="routing-item"><span class="routing-label">Avoid:</span><span class="routing-value routing-avoid">${u.avoid.map(getProviderName).join(", ")}</span></div>`:""}</div><div class="use-case-reason">${u.reason}</div></div>`).join("")}
+
+        const ecosystemLayers=[{name:"Tier 1: Direct Providers",members:["google_ai_studio","groq","mistral_ai","cerebras","nvidia_nim"],characteristics:["Direct API from model owner","Genuine SLA and uptime","Documented rate limits","Enterprise support available","Data privacy policies"],strengths:["Quality","Stability","Trust","Documentation"],weaknesses:["Rate limits","Account required"],best_for:["Production pilots","Research","Regulated workloads"]},{name:"Tier 2: Aggregators",members:["openrouter","cloudflare_workers_ai","github_models"],characteristics:["Route requests to underlying providers","Single API key for multiple models","Add their own rate limits","Occasional model changes"],strengths:["Model diversity","Single endpoint","Convenience"],weaknesses:["Added latency","Model lock risk","Dependent on upstream"],best_for:["Experimentation","Prototyping","Model comparison"]},{name:"Tier 3: Wrappers",members:["deepinfra","glhf_chat"],characteristics:["Community-operated","Often wrapping paid APIs","No SLA, no data policy","Can disappear without notice"],strengths:["Access to premium models","Sometimes no key"],weaknesses:["No reliability","Data privacy unknown","ToS risks"],best_for:["Throwaway prototypes only"],warning:"Never send sensitive data. Never use for production."},{name:"Tier 4: Anonymous APIs",members:["pollinations_ai","llm7_io"],characteristics:["No account or key required","Community-funded","Unknown data handling","Very low rate limits"],strengths:["Zero friction","Instant access","No account"],weaknesses:["Unstable","Slow","No privacy","No documentation"],best_for:["Hackathons","Demos","Quick tests"]},{name:"Tier 5: Trial Credits",members:["together_ai","deepseek","kluster_ai","fireworks_ai","alibaba_model_studio","replicate","hyperbolic"],characteristics:["High quality access temporarily","Requires signup (sometimes CC)","Credits expire","Best model access of any free option"],strengths:["Premium model access","High limits during trial"],weaknesses:["Expires","CC often required","Must upgrade after"],best_for:["Proof of concept","Startup MVP","Paid plan evaluation"]}];
+
+        function renderEcosystem(){document.getElementById("ecosystem-layers").innerHTML=ecosystemLayers.map(layer=>`<div class="layer-card"><div class="layer-title">${layer.name}</div><div class="layer-members">${layer.members.map(m=>`<span class="layer-member">${getProviderName(m)}</span>`).join("")}</div><div style="font-size:0.875rem;color:var(--text-secondary);margin-top:0.5rem"><strong style="color:var(--accent-green)">Strengths:</strong> ${layer.strengths.join(", ")}<br><strong style="color:var(--accent-red)">Weaknesses:</strong> ${layer.weaknesses.join(", ")}</div>${layer.warning?`<div style="margin-top:0.75rem;padding:0.75rem;background:rgba(248,113,113,0.1);border-radius:8px;font-size:0.875rem;color:var(--accent-red)">${layer.warning}</div>`:""}</div>`).join("")}
+
+        function renderWarnings(){document.getElementById("warnings-container").innerHTML=`<div class="warning-box"><div class="warning-title">⚠️ Rate Limits Change Frequently</div><div class="warning-text">Always verify current rate limits against official provider documentation before implementation. Free tiers are subject to change without notice.</div></div><div class="warning-box"><div class="warning-title">⚠️ Chinese Data Law</div><div class="warning-text">DeepSeek, ModelScope, Alibaba Model Studio, and SiliconCloud are subject to Chinese data laws. Do not process personal data of EU/US citizens through these providers without legal review.</div></div><div class="warning-box caution"><div class="warning-title">⚡ Free Tier Not for Production</div><div class="warning-text">Community APIs (Tier 3/4) should never be used for production. Trial credits are temporary — always plan an upgrade path. Check ToS for commercial use restrictions (Mistral and Cohere free tiers are non-commercial only).</div></div><div class="warning-box caution"><div class="warning-title">🔒 Data Privacy</div><div class="warning-text">Google AI Studio uses free tier data for model training. Check each provider's privacy policy. US-only providers may not be suitable for EU-regulated data. Anonymous APIs have no privacy guarantees.</div></div>`}
+
+        function setupSearch(){const searchInput=document.getElementById("global-search");searchInput.addEventListener("input",(e)=>{const query=e.target.value.toLowerCase();const cards=document.querySelectorAll(".provider-card");cards.forEach(card=>{const name=card.getAttribute("data-name");if(name&&name.includes(query)){card.style.display=""}else{card.style.display="none"}})})}
+
+        function setupFilters(){const buttons=document.querySelectorAll(".filter-btn");buttons.forEach(btn=>{btn.addEventListener("click",()=>{buttons.forEach(b=>b.classList.remove("active"));btn.classList.add("active");renderProviders(btn.getAttribute("data-filter"))})})}
+
+        document.addEventListener("DOMContentLoaded",()=>{renderProviders();renderTables();renderUseCases();renderEcosystem();renderWarnings();setupSearch();setupFilters()});
+    </script>
+</body>
+</html>
